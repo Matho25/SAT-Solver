@@ -75,7 +75,7 @@ Pozícia dielika je trojica \( s = (r, x, y) \): otočenie \( r \) a ľavý horn
 Na zakódovanie do CNF boli použité tieto metódy:
 - **Premenné**: Premenné sa číslujú postupne pri vytváraní (trieda `CNF`), indexy sa ukladajú do polí a slovníkov, aby sa dal model spätne dekódovať.
 - **Ekvivalencie** (\( \Leftrightarrow \) s OR a AND) sú zakódované 
-- **Presne jedna pozícia** pre každý dielik: klauzula „aspoň jedna“, 
+- **Presne jedna pozícia**, 
 - **Dosiahnuteľnosť**: Žiadny ťah nevedie nahor, preto sa pozície spracúvajú po riadkoch zhora nadol. V rámci jedného riadku sa prechod (doľava, doprava, otočenie) rozvinie do \( K \) vrstiev, kde \( K \) je počet pozícií v riadku; to stačí na akúkoľvek jednoduchú cestu. Kódujú sa iba implikácie „premenná \( R \) je pravdivá ⇒ existuje dôvod“. Solver teda nemôže „podvádzať“ a označiť nedosiahnuteľnú pozíciu ako dosiahnuteľnú, a opačný smer nie je potrebný.
 - **Odstránenie riadkov**: Počítadlo plných riadkov je obmedzené na \( k \le 4 \). Počiatočná plocha nesmie obsahovať plný riadok.
 
